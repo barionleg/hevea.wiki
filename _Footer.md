@@ -5,7 +5,8 @@ E:\georgien.fr
 FOOTER_with_different_size_letters.html
 
 <img width="93" height="26" alt="image" src="https://github.com/user-attachments/assets/8dd7c4b1-c8ce-4b0f-83c4-4f1776d29668" />
-
+___
+___
 
 file:///E:/WEBB_OFFLINE/hevea/gallium/gallium.inria.fr/~maranget/X/421/poly/listes.html
 
